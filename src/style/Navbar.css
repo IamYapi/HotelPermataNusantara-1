@@ -1,0 +1,85 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to right, #111, #222);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  z-index: 1000;
+}
+
+.navbar-logo {
+  color: #d4af37 !important;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+  align-items: center;
+}
+
+.navbar-menu li,
+.navbar-menu a {
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-menu li:hover,
+.navbar-menu a:hover {
+  color: #d4af37;
+}
+
+/* tombol link */
+.btn-cek {
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(212, 175, 55, 0.16);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: #fff !important;
+  font-weight: 800;
+}
+
+.btn-cek:hover {
+  background: rgba(212, 175, 55, 0.22);
+  color: #fff !important;
+}
+
+/* outline style untuk register */
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+}
+
+.btn-outline:hover {
+  background: rgba(212, 175, 55, 0.14);
+}
+
+@media (max-width: 860px) {
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+
+  .navbar-menu {
+    gap: 12px;
+  }
+
+  .navbar-menu li,
+  .navbar-menu a {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,119 @@
+/* ===============================
+   Auth.css (Login & Register)
+   Navbar-safe version
+================================ */
+
+/* Wrapper page */
+.auth-container {
+  max-width: 420px;
+
+  /* INI KUNCI UTAMANYA ⬇️ */
+  margin: 0 auto;
+  margin-top: 110px; /* ⬅️ jarak dari navbar */
+
+  padding: 28px 26px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(6px);
+}
+
+/* Title */
+.auth-container h2 {
+  margin: 0 0 18px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+  text-align: center;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.auth-field input:focus {
+  border-color: rgba(239, 68, 68, 0.6);
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12);
+}
+
+/* Button */
+.auth-btn {
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #ef4444, #f97316);
+  box-shadow: 0 10px 22px rgba(239, 68, 68, 0.22);
+  transition: 0.2s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-1px);
+}
+
+.auth-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Error */
+.auth-error {
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: #991b1b;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  font-size: 13px;
+}
+
+/* Footer */
+.auth-footer {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13.5px;
+}
+
+.auth-footer a {
+  color: #ef4444;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+================================ */
+@media (max-width: 480px) {
+  .auth-container {
+    margin-top: 95px; /* navbar mobile biasanya lebih kecil */
+    padding: 22px 18px;
+    border-radius: 14px;
+  }
+
+  .auth-container h2 {
+    font-size: 22px;
+  }
+}

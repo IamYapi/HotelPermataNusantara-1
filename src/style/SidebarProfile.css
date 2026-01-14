@@ -1,0 +1,82 @@
+.profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+.profile-sidebar {
+  position: fixed;
+  top: 0;
+  right: -360px;
+  width: 330px;
+  height: 100vh;
+  background: #111;
+  color: white;
+  padding: 18px;
+  z-index: 1001;
+  transition: 0.28s ease;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.profile-sidebar.open {
+  right: 0;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.profile-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+  color: #fff;
+}
+
+.profile-header button {
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.profile-content p {
+  margin: 10px 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.profile-btn,
+.logout-btn {
+  width: 100%;
+  display: block;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  text-align: center;
+  text-decoration: none;
+  background: #d4af37;
+  color: #111;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+}
+
+.profile-btn:hover,
+.logout-btn:hover {
+  filter: brightness(1.04);
+}
+
+.profile-btn.outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(212, 175, 55, 0.65);
+}
+
+.profile-btn.outline:hover {
+  background: rgba(212, 175, 55, 0.14);
+}

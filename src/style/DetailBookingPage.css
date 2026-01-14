@@ -1,0 +1,283 @@
+/* DetailBookingPage.css
+   background soft (tidak full putih), card tetap putih */
+
+.detailpage-wrap {
+  width: 100%;
+  max-width: 900px;
+  margin: 110px auto 40px;
+  padding: 0 16px;
+
+  /* ✅ background yang soft, cocok sama theme hotel */
+  background: radial-gradient(
+      900px 420px at 15% 0%,
+      rgba(184, 134, 11, 0.12),
+      transparent 60%
+    ),
+    radial-gradient(
+      850px 460px at 85% 20%,
+      rgba(239, 68, 68, 0.08),
+      transparent 55%
+    );
+  border-radius: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.detailpage-head {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.detailpage-head h2 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  font-weight: 900;
+  color: #111;
+}
+
+.detailpage-head p {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.detailpage-info {
+  text-align: center;
+  color: #333;
+  margin-top: 18px;
+}
+
+.detailpage-error {
+  text-align: center;
+  color: #b91c1c;
+  margin-top: 12px;
+  font-weight: 800;
+}
+
+.detailpage-success {
+  text-align: center;
+  color: #15803d;
+  margin-top: 12px;
+  font-weight: 900;
+}
+
+.detailpage-card {
+  width: 100%;
+  max-width: 780px;
+  margin: 16px auto 0;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Top grid */
+.detailpage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+}
+
+.detailpage-item {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  padding: 12px;
+  color: #111;
+}
+
+.detailpage-item b {
+  display: block;
+  font-size: 12px;
+  color: rgba(0,0,0,0.55);
+  margin-bottom: 4px;
+}
+
+.detailpage-item.full {
+  grid-column: 1 / -1;
+}
+
+.detailpage-total {
+  font-size: 22px;
+  font-weight: 900;
+  color: #111;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.badge.pending {
+  background: rgba(245, 158, 11, 0.18);
+  color: #92400e;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.badge.paid {
+  background: rgba(34, 197, 94, 0.16);
+  color: #166534;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.badge.cancelled,
+.badge.expired {
+  background: rgba(239, 68, 68, 0.14);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.28);
+}
+
+.detailpage-divider {
+  border: none;
+  height: 1px;
+  background: rgba(0,0,0,0.12);
+  margin: 16px 0;
+}
+
+/* Payment section */
+.detailpage-payment h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 900;
+  color: #111;
+}
+
+.detailpage-paygrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.paybox {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.paybox b {
+  display: block;
+  font-size: 12px;
+  color: rgba(0,0,0,0.55);
+  margin-bottom: 4px;
+}
+
+.paystatus {
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.paystatus.paid {
+  color: #166534;
+}
+.paystatus.pending {
+  color: #92400e;
+}
+.paystatus.failed,
+.paystatus.none {
+  color: #991b1b;
+}
+
+/* Hint box */
+.detailpage-hint {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.detailpage-hint.warn {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  color: #92400e;
+}
+
+.detailpage-hint.ok {
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  color: #166534;
+}
+
+.detailpage-hint.neutral {
+  background: rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.10);
+  color: rgba(0,0,0,0.65);
+}
+
+/* Buttons */
+.detailpage-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  min-width: 170px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 900;
+  font-size: 14px;
+  transition: 0.18s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #b8860b, #d4af37);
+  color: #111;
+  box-shadow: 0 10px 22px rgba(180, 140, 20, 0.18);
+}
+
+.btn.primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn.secondary {
+  background: rgba(0, 0, 0, 0.06);
+  color: #111;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.btn.secondary:hover {
+  transform: translateY(-1px);
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.detailpage-note {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  color: rgba(0,0,0,0.6);
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .detailpage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailpage-paygrid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailpage-head h2 {
+    font-size: 24px;
+  }
+
+  .detailpage-actions {
+    justify-content: center;
+  }
+
+  .detailpage-card {
+    padding: 18px 16px;
+  }
+}

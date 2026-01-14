@@ -1,0 +1,380 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO FULLSCREEN */
+.hero {
+  height: 100vh;
+  background: url("/images/hotel.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+}
+
+.hero-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #d4af37;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* SECTION GLOBAL */
+.section {
+  min-height: 100vh;
+  padding: 120px 10%;
+  color: white;
+  position: relative;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.section > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* BACKGROUND PER SECTION */
+.section-kamar {
+  background: url("/images/hero-home.jpg") center/cover no-repeat;
+}
+
+.section-fasilitas {
+  background: url("/images/permata.jpg") center/cover no-repeat;
+}
+
+.section-contact {
+  background: url("/images/fasi.jpg") center/cover no-repeat;
+}
+
+/* ===============================
+   TYPE KAMAR CARD
+================================ */
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.room-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  color: #333;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-8px);
+}
+
+.room-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.room-card h3 {
+  margin: 15px 0 5px;
+  font-size: 20px;
+}
+
+.room-card p {
+  font-size: 14px;
+  padding: 0 15px;
+  color: #555;
+}
+
+.room-card .price {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #d4af37;
+}
+
+.btn-room {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 25px;
+  background: #d4af37;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-room:hover {
+  background: #b9982f;
+}
+
+/* ===============================
+   FASILITAS CARD
+================================ */
+.fasilitas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.fasilitas-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.4s ease;
+  backdrop-filter: blur(6px);
+}
+
+.fasilitas-card:hover {
+  transform: translateY(-10px);
+}
+
+.fasilitas-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.fasilitas-card h3 {
+  padding: 15px 0;
+}
+
+/* ===============================
+   MODAL POPUP
+================================ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 20px;
+  padding: 25px;
+  position: relative;
+  text-align: center;
+  animation: zoomIn 0.4s ease;
+}
+
+.modal-content img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.modal-content h3 {
+  margin: 15px 0 10px;
+  font-size: 24px;
+}
+
+.modal-content p {
+  font-size: 15px;
+  color: #555;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===============================
+   CONTACT SECTION
+================================ */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 350px;
+  border-radius: 20px;
+  border: none;
+}
+
+.contact-info {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.social-media {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social {
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.social.instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.social.tiktok {
+  background: linear-gradient(45deg, #000000, #ff0050);
+}
+
+.social:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-map iframe {
+    height: 280px;
+  }
+}
+
+.social svg,
+.float svg {
+  width: 20px;
+  height: 20px;
+  fill: white;
+  margin-right: 8px;
+}
+
+/* FLOATING SOCIAL */
+.floating-social {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 999;
+}
+
+.float {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.float.ig {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.float.tt {
+  background: linear-gradient(45deg, #000, #ff0050);
+}
+
+.float.wa {
+  background: #25d366;
+}
+
+.float.wa svg {
+  width: 26px;
+  height: 26px;
+  fill: white;
+}
+
+.float:hover {
+  transform: scale(1.1);
+}

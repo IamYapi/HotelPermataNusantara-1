@@ -1,0 +1,57 @@
+.nota-wrapper {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nota-card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.nota-card h1 {
+  color: #d4af37;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+}
+
+.nota-section {
+  text-align: left;
+  margin: 15px 0;
+}
+
+.highlight {
+  background: #f9f3dc;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.total {
+  font-size: 20px;
+  color: #d4af37;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #d4af37;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+@media print {
+  button {
+    display: none;
+  }
+}
